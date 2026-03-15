@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="ResumeAnalyzer.API/ResumeAnalyzer.API.csproj" />
+    <Project Path="ResumeAnalyzer.Core/ResumeAnalyzer.Core.csproj" />
+    <Project Path="ResumeAnalyzer.Infrastructure/ResumeAnalyzer.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Frontend/" />
+</Solution>
